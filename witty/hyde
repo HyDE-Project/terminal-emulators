@@ -1,0 +1,2 @@
+# HyDE defaults. Override these in ~/.config/witty/config.witty.
+config-file = ?theme

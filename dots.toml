@@ -37,3 +37,32 @@
     paths       = "wezterm.dcol"
     source_root = "wezterm"
     target_root = "${XDG_DATA_HOME}/wallbash/theme"
+
+[witty]
+    description = "Fast, native, GPU-accelerated cross-platform terminal emulator written in V"
+    owner       = "The HyDE Project"
+
+[[witty.dependency]]
+    aur = [ "witty-bin" ]
+
+# HyDE's defaults. Replaced on update.
+[[witty.files]]
+    action      = "sync"
+    paths       = "hyde"
+    source_root = "witty"
+    target_root = "${XDG_CONFIG_HOME}/witty"
+
+# The user's entry point. Never overwritten once it exists.
+[[witty.files]]
+    action      = "preserve"
+    paths       = "config.witty"
+    source_root = "witty"
+    target_root = "${XDG_CONFIG_HOME}/witty"
+
+# The wallbash template. Rendered to ${XDG_CONFIG_HOME}/witty/theme on a
+# theme change and reloaded via SIGUSR2.
+[[witty.files]]
+    action      = "sync"
+    paths       = "witty.dcol"
+    source_root = "witty"
+    target_root = "${XDG_DATA_HOME}/wallbash/theme"
