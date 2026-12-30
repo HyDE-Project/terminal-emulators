@@ -13,8 +13,8 @@ Select the `witty` dot during install, or deploy it directly using `dots.toml` i
 ## Manual setup
 
 1. Copy `witty.dcol` into `~/.local/share/wallbash/theme/` (or `~/.config/hyde/wallbash/theme/` / `~/.config/hyde/wallbash/always/`).
-2. Copy `hyde` and `config.witty` into `~/.config/witty/`.
-3. Ensure `~/.config/witty/` exists before running Wallbash, then run `hyde-shell reload`.
+2. Create `~/.config/witty/` (`mkdir -p ~/.config/witty`), then copy `hyde` and `config.witty` into it.
+3. Run `hyde-shell reload`.
 
 If you already have a `~/.config/witty/config.witty`, add this line instead of replacing it:
 
