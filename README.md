@@ -7,6 +7,7 @@ Wallbash templates for terminal emulators that works on HyDE.
 - [Kitty](https://github.com/HyDE-Project/terminal-emulators/tree/main/kitty)
 - [Warp](https://github.com/HyDE-Project/terminal-emulators/tree/main/warp)
 - [Wezterm](https://github.com/HyDE-Project/terminal-emulators/tree/main/wezterm)
+- [Witty](https://github.com/HyDE-Project/terminal-emulators/tree/main/witty)
 
 ## Usage
 
